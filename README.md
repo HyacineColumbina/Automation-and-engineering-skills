@@ -1,6 +1,6 @@
 # 项目自动化与工程化
 
-**`$engineer-project-workflow`** 是一个面向 Codex 的中文 Skill，适合需要分阶段交付、核验结果或跨会话接续的项目。
+**`$engineer-project-workflow`** 是一个面向 Codex, deepseek harness 等的中文 Skill，适合需要分阶段交付、核验结果或跨会话接续的项目。
 
 它帮助你和 Codex 先约定交付物与验收方式，再安排当前能执行的工作。遇到缺失材料时，Codex 会标明哪些结论受影响，继续处理其他可以独立验证的部分。
 
