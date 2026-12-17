@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目自动化与工程化"
+  short_description: "从需求和检索搭建项目流程，逐步细化任务，按证据自主推进并在需要时交给人工"
+  default_prompt: "使用 $engineer-project-workflow，结合当前请求和项目上下文，按需明确需求、核实依据、组织流程与验收，在已有授权内完成本次约定工作。"
